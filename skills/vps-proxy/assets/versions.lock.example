@@ -1,0 +1,12 @@
+verified_at_utc=<YYYY-MM-DDTHH:MM:SSZ>
+xray_version=<EXACT_VERSION>
+mihomo_version=<EXACT_VERSION>
+caddy_version=<EXACT_VERSION>
+go_version=<EXACT_VERSION>
+xray_asset_sha256=<SHA256>
+mihomo_asset_sha256=<SHA256>
+caddy_asset_sha256=<SHA256>
+xray_config_sha256=<SHA256>
+caddy_config_sha256=<SHA256>
+generated_clash_sha256=<SHA256>
+caddy_route_test=<PASS_OR_NOT_VERIFIED>

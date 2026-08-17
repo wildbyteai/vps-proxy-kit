@@ -1,0 +1,12 @@
+/bin/
+/dist/
+*.local.json
+*.log
+.DS_Store
+
+# Secrets and generated runtime data
+config.json
+*.env
+*.key
+*.pem
+nodes.json

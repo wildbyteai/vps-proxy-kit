@@ -1,0 +1,4 @@
+interface:
+  display_name: "VPS Proxy"
+  short_description: "Build and operate a safe VPS proxy stack"
+  default_prompt: "Use $vps-proxy to design, validate, or operate a self-hosted VPS proxy subscription stack."

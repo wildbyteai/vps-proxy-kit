@@ -1,0 +1,60 @@
+{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 8444,
+      "protocol": "vless",
+      "settings": {
+        "clients": [
+          {"id": "<XHTTP_UUID>"}
+        ],
+        "decryption": "none"
+      },
+      "streamSettings": {
+        "method": "xhttp",
+        "security": "none",
+        "xhttpSettings": {
+          "mode": "auto",
+          "path": "/xhttp"
+        }
+      }
+    },
+    {
+      "listen": "0.0.0.0",
+      "port": <REALITY_PORT>,
+      "protocol": "vless",
+      "settings": {
+        "clients": [
+          {
+            "id": "<REALITY_UUID>",
+            "flow": "xtls-rprx-vision"
+          }
+        ],
+        "decryption": "none"
+      },
+      "streamSettings": {
+        "method": "raw",
+        "security": "reality",
+        "realitySettings": {
+          "show": false,
+          "target": "<REALITY_TARGET>:443",
+          "serverNames": ["<REALITY_SERVER_NAME>"],
+          "privateKey": "<REALITY_PRIVATE_KEY>",
+          "shortIds": ["<REALITY_SHORT_ID>"]
+        }
+      }
+    }
+  ],
+  "outbounds": [
+    {"protocol": "freedom", "tag": "direct"},
+    {"protocol": "blackhole", "tag": "block"}
+  ],
+  "routing": {
+    "rules": [
+      {"type": "field", "ip": ["geoip:private"], "outboundTag": "block"}
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "listen": "127.0.0.1:8765",
+  "allow_public_listen": false,
+  "xhttp_uuid": "<XHTTP_UUID>",
+  "edge_domain": "<EDGE_DOMAIN>",
+  "subscription_token": "<SUBSCRIPTION_TOKEN_32_TO_128_URLSAFE_CHARS>",
+  "xhttp_path": "/xhttp",
+  "endpoints": [
+    {"name": "XHTTP-01", "address": "<CLOUDFLARE_ENDPOINT_IP_OR_HOSTNAME>"}
+  ],
+  "reality": {
+    "name": "REALITY",
+    "uuid": "<REALITY_UUID>",
+    "address": "<VPS_IP>",
+    "port": <REALITY_PORT>,
+    "public_key": "<REALITY_PUBLIC_KEY>",
+    "short_id": "<REALITY_SHORT_ID>",
+    "server_name": "<REALITY_SERVER_NAME>"
+  }
+}

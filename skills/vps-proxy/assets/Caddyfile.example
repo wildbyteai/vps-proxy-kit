@@ -1,0 +1,26 @@
+{
+	email "<ACME_EMAIL>"
+}
+
+<SUB_DOMAIN> {
+	handle /sub/* {
+		reverse_proxy 127.0.0.1:8765
+	}
+
+	handle {
+		respond 404
+	}
+}
+
+<EDGE_DOMAIN> {
+	@xhttp path /xhttp /xhttp/*
+	handle @xhttp {
+		reverse_proxy 127.0.0.1:8444 {
+			flush_interval -1
+		}
+	}
+
+	handle {
+		respond 404
+	}
+}

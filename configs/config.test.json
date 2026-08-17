@@ -1,0 +1,21 @@
+{
+  "listen": "127.0.0.1:8765",
+  "allow_public_listen": false,
+  "xhttp_uuid": "11111111-1111-4111-8111-111111111111",
+  "edge_domain": "edge.example.com",
+  "subscription_token": "0123456789abcdef0123456789abcdef",
+  "xhttp_path": "/xhttp",
+  "endpoints": [
+    {"name": "XHTTP-A", "address": "192.0.2.10"},
+    {"name": "XHTTP-B", "address": "198.51.100.20"}
+  ],
+  "reality": {
+    "name": "REALITY",
+    "uuid": "22222222-2222-4222-8222-222222222222",
+    "address": "203.0.113.30",
+    "port": 9446,
+    "public_key": "WwhzUUl8oZ1I3D9Iu2n6bhwGTTuG8IF2K8USl38NjEc",
+    "short_id": "a1b2c3d4",
+    "server_name": "www.cloudflare.com"
+  }
+}

@@ -1,0 +1,29 @@
+[Unit]
+Description=VPS Proxy subscription server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=vps-proxy
+Group=vps-proxy
+ExecStart=/usr/local/bin/vps-proxy-sub -config /etc/vps-proxy/config.json serve
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target
